@@ -1,0 +1,34 @@
+{
+  "_comment": "Copy this to config.json and fill in your credentials. Never commit config.json to git.",
+  "twitter": {
+    "consumerKey": "YOUR_TWITTER_CONSUMER_KEY",
+    "consumerSecret": "YOUR_TWITTER_CONSUMER_SECRET",
+    "accessToken": "YOUR_TWITTER_ACCESS_TOKEN",
+    "accessTokenSecret": "YOUR_TWITTER_ACCESS_TOKEN_SECRET"
+  },
+  "anthropic": {
+    "apiKey": "YOUR_ANTHROPIC_API_KEY"
+  },
+  "engagement": {
+    "searchQueries": [
+      "bedtime routine kids lang:en -is:retweet",
+      "toddler bedtime struggle lang:en -is:retweet",
+      "kids wont sleep lang:en -is:retweet",
+      "bedtime story kids tonight lang:en -is:retweet",
+      "parenting bedtime tips lang:en -is:retweet"
+    ],
+    "replyCount": 3,
+    "relevantKeywords": ["kid", "child", "parent", "bedtime", "story", "sleep", "toddler", "baby", "daughter", "son"],
+    "brandHandle": "@YourBrandHandle",
+    "brandUrl": "https://yourbrand.com",
+    "brandDescription": "A friendly AI-powered service for parents"
+  },
+  "follow": {
+    "targetHandles": [
+      "@ParentingInfluencer1",
+      "@SleepExpert2",
+      "@KidsStorytellerX"
+    ],
+    "delayBetweenFollowsMs": 1000
+  }
+}
